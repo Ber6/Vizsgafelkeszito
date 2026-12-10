@@ -23,3 +23,15 @@ window.addSec = function (sec, qs) {
     window.QUESTIONS.push(q);
   });
 };
+// Kiegészítés egy már betöltött szakaszhoz (anyag + kérdések).
+window.addExtra = function (secId, mdText, qs) {
+  const sec = window.SECTIONS.find(s => s.id === secId); if (!sec) return;
+  if (mdText) {
+    const i = sec.md.indexOf('## Könnyen összekeverhető');
+    sec.md = i < 0 ? sec.md + '\n' + mdText : sec.md.slice(0, i) + mdText + '\n\n' + sec.md.slice(i);
+  }
+  const before = window.QUESTIONS.length;
+  const tmp = { id: secId }; const keep = window.SECTIONS; window.SECTIONS = [];
+  window.addSec(tmp, qs); window.SECTIONS = keep;
+  window.QUESTIONS.slice(before).forEach((q, i) => { q.id = 's' + secId + 'x' + (i + 1); });
+};

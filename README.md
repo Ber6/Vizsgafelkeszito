@@ -1,16 +1,17 @@
-# Marketing vizsga – gyakorlóoldal (PTE KTK)
+# Vizsgagyakorló – PTE KTK (Marketing, Gazdaságinformatika)
 
-Nem hivatalos, hallgatói gyakorlóoldal a PTE KTK Marketing félévzáró vizsgájához.
+Nem hivatalos, hallgatói gyakorlóoldal. A nyitóoldalon választható a tárgy:
 
-**Mit tud?**
-- **Tanulás:** 16 szakasz (10–15 perc olvasás), mindegyik után visszakérdezés: igaz/hamis és feleletválasztós kérdések, „biztos / tipp” jelöléssel, magyarázattal, korábbi szakaszokból is.
-- **Kifejtős gyakorlás:** 6 eset (hosszú szöveg + 4 kérdés), mintaválasszal és kulcsszó-ellenőrzéssel.
-- **Számolásgyakorló:** a 8 vizsgatípus végtelen új feladattal, véletlen számokkal, teljes levezetéssel.
-- **Próbavizsga:** 90 perc, a valódi formátumban (10 I/H, 6 feleletválasztós, eset, 2 számolás).
-- **Kártyák, hibanapló, ismétlőlap:** összekeverhető fogalmak, a saját hibáid ismétlése, nyomtatható összefoglaló.
+- **[Marketing](marketing/)** – 16 szakasz, tesztek, kifejtős esetek, számolásgyakorló, 90 perces próbavizsga, kártyák, ismétlőlap.
+- **[Gazdaságinformatika](gazdinfo/)** – elméleti vizsga (Kacsukné Bruckner – Kiss: *Bevezetés az üzleti informatikába*, 1–18. fejezet):
+  - 13 szakasz az előadások beosztása szerint, saját összefoglalóval;
+  - ~430 kérdés a vizsga kérdéstípusaival: igaz/hamis, egy- és többválaszos, kiegészítés, sorba rendezés, párosítás, állítás–indoklás – „biztos / tipp” jelöléssel, magyarázattal, visszakérdezéssel a korábbi szakaszokból;
+  - 60 kérdéses, 60 perces próbavizsga egyesével, visszalépés nélkül (mint az igazi);
+  - kétoldalas, **kézzel lemásolható** A4-es puskaterv (a vizsgán csak saját kézzel írt puska engedélyezett);
+  - kártyák, hibanapló.
 
-Az eredmények csak a saját böngésződben tárolódnak (localStorage). Nincs szükség telepítésre: statikus HTML/JS, GitHub Pages-en fut.
+Az eredmények csak a saját böngészőben tárolódnak (localStorage, tárgyanként külön). Statikus HTML/JS, GitHub Pages-en fut.
 
-**Forrás:** az órai diasorok és Rekettye–Törőcsik–Hetesi (szerk.): *Bevezetés a marketingbe* (2. kiadás, Akadémiai Kiadó, 2022) alapján készült saját összefoglaló. A vizsgán az oktató anyaga a mérvadó. Hibát találtál? Nyiss egy issue-t.
+**Forrás:** saját összefoglalók az órai anyagok és a tankönyvek alapján – a vizsgán az oktató anyaga a mérvadó. Hibát találtál? Nyiss egy issue-t.
 
 A Markdown-megjelenítéshez a [marked](https://github.com/markedjs/marked) könyvtárat használja (MIT licenc).
