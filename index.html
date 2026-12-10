@@ -3,32 +3,32 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Marketing vizsga – gyakorló (PTE KTK)</title>
-<meta name="description" content="Nem hivatalos gyakorlóoldal a PTE KTK Marketing vizsgájához: anyag szakaszonként, tesztek, számolásgyakorló, próbavizsga.">
-<link rel="stylesheet" href="style.css">
+<title>Vizsgagyakorló – PTE KTK</title>
+<meta name="description" content="Nem hivatalos hallgatói gyakorlóoldal a PTE KTK vizsgáihoz: Marketing és Gazdaságinformatika.">
+<link rel="stylesheet" href="marketing/style.css">
+<script>
+  // Régi linkek (pl. …/#/szakasz/3) a Marketing-oldalra mutattak – oda irányítjuk őket.
+  if (location.hash && location.hash.length > 2) location.replace('marketing/' + location.hash);
+</script>
+<style>
+  .pick { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 24px; }
+  .pick a { display: block; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; text-decoration: none; color: var(--ink); transition: border-color .15s, transform .15s; }
+  .pick a:hover { border-color: var(--accent); transform: translateY(-2px); }
+  .pick b { display: block; font: 700 26px/1.2 var(--serif); margin-bottom: 6px; }
+  .pick .when { display: inline-block; font-size: 13px; color: var(--accent); background: var(--accent-soft); padding: 2px 8px; border-radius: 99px; margin-bottom: 10px; }
+  .pick small { color: var(--muted); display: block; }
+</style>
 </head>
 <body>
-<header class="top">
-  <a href="#/" class="brand">Marketing<span>vizsga</span></a>
-  <nav id="nav">
-    <a href="#/tanulas">Tanulás</a>
-    <a href="#/szamolas">Számolás</a>
-    <a href="#/probavizsga">Próbavizsga</a>
-    <a href="#/kartyak">Kártyák</a>
-    <a href="#/hibanaplo">Hibanapló</a>
-    <a href="#/ismetlolap">Ismétlőlap</a>
-  </nav>
-</header>
-<main id="app"></main>
-<footer class="foot">
-  Nem hivatalos, hallgatói gyakorlóoldal. Az órai diasorok és a tankönyv (Rekettye–Törőcsik–Hetesi: <i>Bevezetés a marketingbe</i>) alapján készült összefoglaló – a vizsgán az oktató anyaga a mérvadó. Ha hibát találsz, szólj!
-  <br>Az eredményeid csak a saját böngésződben tárolódnak.
-</footer>
-<script src="marked.min.js"></script>
-<script src="content.js"></script>
-<script src="questions.js"></script>
-<script src="cases.js"></script>
-<script src="calc.js"></script>
-<script src="app.js"></script>
+<header class="top"><span class="brand">Vizsga<span>gyakorló</span></span></header>
+<main>
+  <h1>Melyik vizsgára tanulsz?</h1>
+  <p class="lead">PTE KTK, Pénzügy és számvitel BSc · nem hivatalos, hallgatói gyakorlóoldal. Válassz tárgyat – az eredményeid tárgyanként külön, a saját böngésződben tárolódnak.</p>
+  <div class="pick">
+    <a href="marketing/"><span class="when">Marketing</span><b>Marketing</b><small>16 szakasz, tesztek, kifejtős esetek, számolásgyakorló, 90 perces próbavizsga, kártyák, ismétlőlap.</small></a>
+    <a href="gazdinfo/"><span class="when">Gazdaságinformatika</span><b>Gazdaságinformatika</b><small>Elméleti vizsga: 13 szakasz a tankönyv 1–18. fejezetéből, a vizsga összes kérdéstípusa, 60 kérdéses próbavizsga visszalépés nélkül, kézzel írható A4-es puskaterv.</small></a>
+  </div>
+</main>
+<footer class="foot">Nem hivatalos, hallgatói gyakorlóoldal – a vizsgán az oktató anyaga a mérvadó. Ha hibát találsz, szólj!</footer>
 </body>
 </html>
