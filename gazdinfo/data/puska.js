@@ -15,7 +15,7 @@ window.PUSKA = [
 - OS: boot, programfuttatás, erőforrás; multitaszk (programok) ≠ időosztás (felhasználók)
 - nyelvek: **gépi → assembly → procedurális (gépfüggetlen!) → 4GL (mit, nem hogyan)**; OO: C++, Java
 - assembler / compiler (kódot ad) / interpreter (azonnal futtat)
-- Moore: **18** hó` },
+- Moore: **18** hó; soros/párhuzamos (párh. ≠ mindig jobb)` },
     { t: '3. Adat', md: `
 - byte = 8 bit = 256; KB→MB→GB→TB ×1024
 - **karakter → mező → rekord → fájl**

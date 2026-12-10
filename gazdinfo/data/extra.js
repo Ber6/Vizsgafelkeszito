@@ -1,7 +1,11 @@
 // A mintavizsga (a38069) azon kérdései, amelyek nem (vagy nem így) szerepelnek a tankönyv szövegében –
 // valószínűleg az előadásokról. A válaszok a mintavizsga megoldókulcsából származnak.
 addExtra(1, `## A mintavizsgából (az előadás anyaga)
-- **Moore törvénye:** a számítógépek teljesítménye kb. **18 havonta** duplázódik.`, [
+- **Moore törvénye:** a számítógépek teljesítménye kb. **18 havonta** duplázódik.
+- **Rendszerelemek kapcsolata:** **soros** (az elemek egymás után működnek) és **párhuzamos** (több úton is működhet). A párhuzamos **nem mindig jobb** a sorosnál – az átbocsátóképessége nem mindig nagyobb.
+- **Rendszerállapot:** a rendszer adott időpontbeli jellemzőinek összessége.`, [
+  ['ar', 'A párhuzamos kapcsolat jobb, mint a soros,', 'mert az átbocsátóképessége mindig nagyobb.', 'E', 'A mintavizsga megoldókulcsa szerint mindkettő hamis.'],
+  ['mc', 'Mi a rendszerállapot?', ['a rendszer adott időpontbeli jellemzőinek összessége', 'a rendszer határa', 'a rendszer outputjainak összessége', 'a vezérlési eljárások listája'], 'Ashby törvénye a rendszerállapotokhoz rendel vezérlési eljárásokat.'],
   ['fill', 'Moore törvénye szerint hány havonta duplázódik a teljesítmény? (a mintavizsga szerint)', ['18', 'tizennyolc'], 'A mintavizsga megoldókulcsa szerint 18 hónap.']
 ]);
 addExtra(4, `## A mintavizsgából (az előadás anyaga)
